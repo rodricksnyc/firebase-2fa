@@ -1,0 +1,11 @@
+runtime: nodejs18  # Choose a suitable Node.js runtime
+env: standard
+
+service: default # Replace with your desired service name
+
+instance_class: F1  # Adjust instance class based on your needs
+
+# Additional configurations (optional)
+handlers:
+  - url: /.*
+    script: auto  # Let Next.js handle routing
